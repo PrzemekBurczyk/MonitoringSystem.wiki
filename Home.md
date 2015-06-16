@@ -16,7 +16,7 @@ Interfejs użytkownika oraz komponeny graficzne zostały wykonany w WPF (Windows
 Komunikacja klient - serwer z wykorzystaniem protokołu TCP
 
 
-IGuiComponent - interfejs komponentu. 
+**IGuiComponent **- interfejs komponentu. 
 * Pola:
     * String ComponentDisplayName - nazwa komponentu
     * bool State - czy komponent jest używany
@@ -25,7 +25,7 @@ IGuiComponent - interfejs komponentu.
     * IGuiComponent getNewInstance() - zwraca instancję komponentu
 
 
-ClientConnection - klasa obsługująca odbiór żadania połączenia od klienta, zarządzaniem nim, odbiera i wysyła informacje do klienta.
+**ClientConnection **- klasa obsługująca odbiór żadania połączenia od klienta, zarządzaniem nim, odbiera i wysyła informacje do klienta.
 * Pola:
    * TcpClient - klienta, który łączy się z serwerem poprzez TCP
    * ClientObject - obiekt klienta z danymi, jakie o sobie przesyła (nazwa, sensory
