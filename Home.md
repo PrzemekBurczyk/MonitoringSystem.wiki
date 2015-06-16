@@ -1,8 +1,8 @@
-Projekt: aplikacja do wizualizacji danych otrzymywanych od urządzeń
+# Projekt: aplikacja do wizualizacji danych otrzymywanych od urządzeń
 
 Nasz projekt dotyczył utworzenia aplikacji, która obsługuje dane otrzymywane od urządzeń komunikujących się z serwerem aplikacji i przedstawianiu ich w postaci wykresów, diagramów lub innych komponentów graficznych.
 
-Na aplikację składa się:
+## Składowe aplikacji
 * klient w Javie i w C++, który łączy się z serwerem aplikacji i może wysyłać do niego dane potrzebne do wizualizacji
 * serwer aplikacji, który służy do komunikacji z urządzeniami wysyłającymi dane. Urządzenie łączy się z serwerem, wskazując na gotowość do wysyłania danych. Typy tych danych przesyła do serwera.
 * interfejsu użytkownika - dzięki niemu użytkownik dostaje informację o podłączonych do serwera urządzeniach oraz sensorach, jakie odbierają dane u tych urządzeń i jakie dane mogą zostać nam udostępnione. Użytkownik może wybrać komponenty, jakie mają zostać wyświetlone, a następnie spośród podłączonych urządzeń wybrać taki sensor, który dostarczy nam danych o typie zgodnym z wybranym komponentem. Gdy urządzenie otrzyma informację o wyborze użytkownika, zaczyna emitować dane prosto do serwera, a te są prezentowane w komponentach
