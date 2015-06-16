@@ -7,3 +7,5 @@ Nasz projekt dotyczył utworzenia aplikacji, która obsługuje dane otrzymywane 
 * serwer aplikacji, który służy do komunikacji z urządzeniami wysyłającymi dane. Urządzenie łączy się z serwerem, wskazując na gotowość do wysyłania danych. Typy tych danych przesyła do serwera.
 * interfejsu użytkownika - dzięki niemu użytkownik dostaje informację o podłączonych do serwera urządzeniach oraz sensorach, jakie odbierają dane u tych urządzeń i jakie dane mogą zostać nam udostępnione. Użytkownik może wybrać komponenty, jakie mają zostać wyświetlone, a następnie spośród podłączonych urządzeń wybrać taki sensor, który dostarczy nam danych o typie zgodnym z wybranym komponentem. Gdy urządzenie otrzyma informację o wyborze użytkownika, zaczyna emitować dane prosto do serwera, a te są prezentowane w komponentach
 * graficzne komponenty - wyświetlane w głównym oknie interfejsu użytkownika, stanowią grariczną reprezentację otrzymanych od urządzeń danych
+
+Sposób komunikacji pomiędzy klientami a serwerem - poprzez JSony, któ
