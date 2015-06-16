@@ -16,15 +16,11 @@ Interfejs użytkownika oraz komponeny graficzne zostały wykonany w WPF (Windows
 Komunikacja klient - serwer z wykorzystaniem protokołu TCP
 
 ## Interfejsy
-`public interface IGuiComponent
 
-{
-        String ComponentDisplayName { get; set; }
-
-        bool State { get; set; }
-
-        void AddValue(DataValue dataValue);
-
-
-        IGuiComponent getNewInstance();`
-}`
+* IGuiComponent - interfejs komponentu. 
+* Pola:
+** String ComponentDisplayName - nazwa komponentu
+* bool State - czy komponent jest używany
+** Metody:
+* void AddValue(DataValue dataValue) - dodawanie danych z sensorów do komponentu
+* IGuiComponent getNewInstance() - zwraca instancję komponentu
