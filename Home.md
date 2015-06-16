@@ -16,11 +16,15 @@ Interfejs użytkownika oraz komponeny graficzne zostały wykonany w WPF (Windows
 Komunikacja klient - serwer z wykorzystaniem protokołu TCP
 
 ## Interfejsy
-`public interface IGuiComponent`
-`{`
-        `String ComponentDisplayName { get; set; }`
-        `bool State { get; set; }`
-        `void AddValue(DataValue dataValue);`
+`public interface IGuiComponent
 
-        `IGuiComponent getNewInstance();`
-`}`
+{
+        String ComponentDisplayName { get; set; }
+
+        bool State { get; set; }
+
+        void AddValue(DataValue dataValue);
+
+
+        IGuiComponent getNewInstance();`
+}`
