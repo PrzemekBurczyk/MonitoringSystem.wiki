@@ -17,10 +17,10 @@ Komunikacja klient - serwer z wykorzystaniem protokołu TCP
 
 ## Interfejsy
 
-* IGuiComponent - interfejs komponentu. 
+IGuiComponent - interfejs komponentu. 
 * Pola:
-** String ComponentDisplayName - nazwa komponentu
-* bool State - czy komponent jest używany
-** Metody:
-* void AddValue(DataValue dataValue) - dodawanie danych z sensorów do komponentu
-* IGuiComponent getNewInstance() - zwraca instancję komponentu
+    * String ComponentDisplayName - nazwa komponentu
+    * bool State - czy komponent jest używany
+* Metody:
+    * void AddValue(DataValue dataValue) - dodawanie danych z sensorów do komponentu
+    * IGuiComponent getNewInstance() - zwraca instancję komponentu
