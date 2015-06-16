@@ -9,7 +9,7 @@ Nasz projekt dotyczył utworzenia aplikacji, która obsługuje dane otrzymywane 
 * graficzne komponenty - wyświetlane w głównym oknie interfejsu użytkownika, stanowią graficzną reprezentację otrzymanych od urządzeń danych
 
 ## Języki programowania i technologie
-Serwer, interfejs użytkownika aplikacji serwerowej i komponenty graficzne - język c#
+Serwer, interfejs użytkownika aplikacji serwerowej i komponenty graficzne - język C#
 Aplikacje klienta łączące się z serwerem: języki Java i C++
 
 Interfejs użytkownika oraz komponeny graficzne zostały wykonany w WPF (Windows Presentation Foundation).
