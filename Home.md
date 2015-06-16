@@ -15,7 +15,6 @@ Aplikacje klienta łączące się z serwerem: języki Java i C++
 Interfejs użytkownika oraz komponeny graficzne zostały wykonany w WPF (Windows Presentation Foundation).
 Komunikacja klient - serwer z wykorzystaniem protokołu TCP
 
-## Interfejsy
 
 IGuiComponent - interfejs komponentu. 
 * Pola:
@@ -24,3 +23,18 @@ IGuiComponent - interfejs komponentu.
 * Metody:
     * void AddValue(DataValue dataValue) - dodawanie danych z sensorów do komponentu
     * IGuiComponent getNewInstance() - zwraca instancję komponentu
+
+
+ClientConnection - klasa obsługująca odbiór żadania połączenia od klienta, zarządzaniem nim, odbiera i wysyła informacje do klienta.
+* Pola:
+   * TcpClient - klienta, który łączy się z serwerem poprzez TCP
+   * ClientObject - obiekt klienta z danymi, jakie o sobie przesyła (nazwa, sensory
+   * ClientDataReceivedDelegate onDataReceived - delegat umożliwiający podpięcie metody do uzyskiwania danych z sensorów klienta
+   * ClientDisconnectedDelegate onDisconnect - rozłączanie się z klientem
+   * byte[] receivedDataLeftovers - Data, which were loaded with previous read, but belonging to currently parsed packet.
+
+* Metody:
+   * public ClientObject retreiveClientObject() - uzyskiwanie danych klienta
+   * public void HandleClientComm() - zarządzanie połączeniem
+   * public string readMessage() - parsowanie wiadomości klienta
+   * public void WriteMessage(String message) - odpowiedź do klienta
