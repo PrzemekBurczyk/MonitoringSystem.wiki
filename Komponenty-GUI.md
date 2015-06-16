@@ -28,3 +28,5 @@ Aplikacja pozwala na rozmieszczenie komponentów graficznych w zdefiniowanym w a
 
 Jeżeli wybrana przestrzeń jest prostokątem, możliwe będzie dodanie do niej komponentu graficznego.
 ![Filled Grid](https://raw.githubusercontent.com/PrzemekBurczyk/MonitoringSystem/master/Resources/Grid_filled.PNG)
+
+Każda komórka Grid'a jest ograniczona elementami typu Splitter. Splitter ten może być wykorzystany do dynamicznej zmiany rozmiarów komórek gridu. Należy jednak zwrócić uwagę, że zmieniamy rozmiar całego wiersza/kolumny, a nie tylko pojedynczej kolumny.
